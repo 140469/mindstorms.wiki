@@ -19,6 +19,7 @@ benjamin goed gewerkt
 **_29/9/2021_**
 
 Lukas en Tony waren in Griekenland ------> niks gedaan
+
 Benjamin heel goed gewerkt, hele robot design verbeterd
 
 **_6/10/2021_**
