@@ -4,17 +4,17 @@
 
 **_15/9/2021_**
 
-oke bitches,
+Oke Programmeerfanaten,
 
-we hebben onze robot 80% af en de code heeft een goed begin,
+We hebben onze robot 80% af en de code heeft een goed begin,
 
-kusjesss
-benjamin, lukas en tony
+Kusjesss
+Benjamin, Lukas en Tony
 
 **_22/9/2021_**
 
-lukas en tony robot meerdere keren getest
-benjamin goed gewerkt
+Lukas en Tony robot meerdere keren getest
+Benjamin goed gewerkt
 
 **_29/9/2021_**
 
