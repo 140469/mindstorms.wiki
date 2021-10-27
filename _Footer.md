@@ -2,27 +2,58 @@
 
 ***
 
-**_15/9/2021_**
+# **_15/9/2021_** - Les 1
 
-Oke Programmeerfanaten,
+_**Wat we hebben gedaan:**_
+1. Oriëntatie op mindstorms;
+2. Verschillende designs mindstorms auto bekeken;
 
-We hebben onze robot 80% af en de code heeft een goed begin,
+**_Te doen volgende les:_**
+* beginnen met het maken en ontwerpen van de auto.
 
-Kusjesss
-Benjamin, Lukas en Tony
+# **_22/9/2021_** - Les 2
 
-**_22/9/2021_**
+_**Wat we hebben gedaan:**_
+1. Auto afgemaakt en ontworpen;
+2. Begonnen met programmeren.
 
-Lukas en Tony robot meerdere keren getest
-Benjamin goed gewerkt
+**_Te doen volgende les:_**
+* Maken efficiënter design.
 
-**_29/9/2021_**
+# **_29/9/2021_** - Les 3
 
-Lukas en Tony waren in Griekenland ------> niks gedaan
+_**Wat we hebben gedaan:**_
+*1. Efficiënter design gemaakt.
 
-Benjamin heel goed gewerkt, hele robot design verbeterd
+**_Te doen volgende les:_**
+* Code optimaliseren en via '_trial and error'_ verschillende codes proberen.
 
-**_6/10/2021_**
+**_Bijzonderheden:_**
+* Tony en Lukas waren niet aanwezig, ze gingen met gymnasium naar Athene. 
 
-Met z'n 3en code aan het perfectioneren, helaas vaak verkeerd gegaan, aan het begin van de les
-hadden we betere code dan aan het eind. Hopelijk volgende week goede code.
+# **_6/10/2021_** - Les 4
+
+_**Wat we hebben gedaan:**_
+1. Code geoptimaliseerd, helaas ging dit niet volgens wensen.
+
+**_Te doen volgende les:_**
+* Aan de slag met de afstandssensor en de code van de lichtsensor optimaliseren.
+
+# **_13/10/2021_** - Les 5
+
+_**Wat we hebben gedaan:**_
+1. Wederom verschillende codes geprobeerd, tot onze spijt waren géén van allen succesvol.
+
+**_Te doen volgende les:_**
+* Racen!
+# **_20/10/2021_** - Geen Les
+
+{VAKANTIE}
+
+# **_27/10/2021_** - Les 6 
+
+**_Wat we hebben gedaan:_**
+1. De robot opnieuw bouwen, i.v.m. modules;
+2. De code optimaliseren en hopen op een gunstige uitkomst;
+3. Het bijwerken van de logboek;
+4. Het maken van een reflectie.
