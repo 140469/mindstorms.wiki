@@ -6,7 +6,7 @@
 
 _**Wat we hebben gedaan:**_
 1. Oriëntatie op mindstorms;
-2. Verschillende designs mindstorms auto bekeken;
+2. Verschillende designs mindstorms auto bekeken.
 
 **_Te doen volgende les:_**
 * beginnen met het maken en ontwerpen van de auto.
