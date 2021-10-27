@@ -23,7 +23,7 @@ _**Wat we hebben gedaan:**_
 # **_29/9/2021_** - Les 3
 
 _**Wat we hebben gedaan:**_
-*1. Efficiënter design gemaakt.
+1. Efficiënter design gemaakt.
 
 **_Te doen volgende les:_**
 * Code optimaliseren en via '_trial and error'_ verschillende codes proberen.
