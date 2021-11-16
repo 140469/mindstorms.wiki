@@ -4,4 +4,7 @@ _Mindstorms was een interessant en leerzaam project. Echter wel verbazingwekkend
 
 # Reflectie Tony
 
+_Nou dat was Mindstorms, enigszins teleurgesteld door alle tegenslagen en de hulp (niet gekregen) die we kregen. Wat Benjamin ook al zei, er waren problemen met onze computer, want onze code werkte wel met de robot van een ander groepje en niet met die van ons, wat erg vreemd was. Ik vind dat we hier niet genoeg mee geholpen waren. Door dit alles ben ik een beetje teleurgesteld over Mindstorms_
+
 # Reflectie Lukas
+_Mindstorms was voor ons een moeizaam project. We begonnen erg sterk met het bouwen van onze zelf ontworpen robot en we begonnen al snel aan een code, 
